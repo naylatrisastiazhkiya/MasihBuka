@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876632730936",
+    "project_id": "masihbuka",
+    "storage_bucket": "masihbuka.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876632730936:android:a06eee378db1b1bbd6e5cd",
+        "android_client_info": {
+          "package_name": "com.example.masibuka"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDPr-M06jKQgR_aPH9uPOCAN3DTl1_06dc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
